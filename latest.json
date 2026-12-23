@@ -1,17 +1,18 @@
 {
-    "versionCode":  44,
-    "versionName":  "0.24.0",
-    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.0/zhangji-v0.24.0.apk",
-    "sha256":  "b861efac060f8bf098b65b7ed8d655d08f5e37b90210680dd523eb5bbd8add4d",
-    "size":  25055195,
-    "publishedAt":  "2026-12-23T16:42:42Z",
+    "versionCode":  45,
+    "versionName":  "0.24.1",
+    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
+    "sha256":  "a0d1271c70e1e1817c46fdb5b281e51e6ca9ed4d392565ce0d55ad0d15db1761",
+    "size":  25022427,
+    "publishedAt":  "2026-12-23T17:12:00Z",
     "notes":  [
-                  "三版开屏动画：纸页落笔、一笔成账、金币入账，设置在「开屏动画」里逐版试看并选用",
-                  "更新检查改为两条线路同时请求，5.5 秒内必有结果，不再干等单条线路",
-                  "新版安装包优先走 CDN 镜像，失败自动回退到 GitHub 官方发布",
-                  "覆盖安装，账本、邀请码状态与设置都保留"
+                  "开屏动画固定为「纸页落笔」，去掉另外两版和设置里的开屏自选/试看入口",
+                  "修复部分移动网络下提示「连不上更新服务」：新增更易连通的 CDN/代理更新线路，同时保留 GitHub 官方兜底",
+                  "更新包仍会核对版本、大小、SHA-256 与安装签名，校验不通过不安装",
+                  "覆盖安装即可，账本、邀请码状态与原有设置均保留"
               ],
     "apkMirrors":  [
-                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@59064ad91965da2113a1bf9576da69a5a14d9708/apk/zhangji-v0.24.0.apk"
+                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
+                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@a68f679f878459b8b5fd28e916810ed28ade83a2/apk/zhangji-v0.24.1.apk"
                    ]
 }
