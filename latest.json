@@ -2,7 +2,7 @@
     "versionCode":  45,
     "versionName":  "0.24.1",
     "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
-    "sha256":  "a0d1271c70e1e1817c46fdb5b281e51e6ca9ed4d392565ce0d55ad0d15db1761",
+    "sha256":  "4a8c51652cd330b3e62c119cd0ccf078a86769080f16975a77913e73a73ff36d",
     "size":  25022427,
     "publishedAt":  "2026-12-23T17:12:00Z",
     "notes":  [
@@ -13,6 +13,6 @@
               ],
     "apkMirrors":  [
                        "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
-                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@a68f679f878459b8b5fd28e916810ed28ade83a2/apk/zhangji-v0.24.1.apk"
+                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@4378192a7902ab26082fe20c21d5a88b337f41c8/apk/zhangji-v0.24.1.apk"
                    ]
 }
