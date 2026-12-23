@@ -2,9 +2,9 @@
     "versionCode":  44,
     "versionName":  "0.24.0",
     "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.0/zhangji-v0.24.0.apk",
-    "sha256":  "72f21821110699133dc1287e2d0857f2c0e24d5ffb14559451866ddabed2aa06",
-    "size":  25055343,
-    "publishedAt":  "2026-12-23T16:38:07Z",
+    "sha256":  "b861efac060f8bf098b65b7ed8d655d08f5e37b90210680dd523eb5bbd8add4d",
+    "size":  25055195,
+    "publishedAt":  "2026-12-23T16:42:42Z",
     "notes":  [
                   "三版开屏动画：纸页落笔、一笔成账、金币入账，设置在「开屏动画」里逐版试看并选用",
                   "更新检查改为两条线路同时请求，5.5 秒内必有结果，不再干等单条线路",
@@ -12,6 +12,6 @@
                   "覆盖安装，账本、邀请码状态与设置都保留"
               ],
     "apkMirrors":  [
-                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@292e4bc957afa4e6a88ab660b1d62d0cfacced89/apk/zhangji-v0.24.0.apk"
+                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@59064ad91965da2113a1bf9576da69a5a14d9708/apk/zhangji-v0.24.0.apk"
                    ]
 }
