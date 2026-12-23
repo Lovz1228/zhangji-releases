@@ -1,14 +1,17 @@
 {
-    "versionCode":  43,
-    "versionName":  "0.23.0",
-    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.23.0/zhangji-v0.23.0.apk",
-    "sha256":  "8285fb7a4c4b19742845d51ff233e982a06c21441a75682926c11429e147c0d9",
-    "size":  24973423,
-    "publishedAt":  "2026-12-23T15:40:12Z",
+    "versionCode":  44,
+    "versionName":  "0.24.0",
+    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.0/zhangji-v0.24.0.apk",
+    "sha256":  "72f21821110699133dc1287e2d0857f2c0e24d5ffb14559451866ddabed2aa06",
+    "size":  25055343,
+    "publishedAt":  "2026-12-23T16:38:07Z",
     "notes":  [
-                  "首次打开要输入好友邀请码，只在本机核对，不上传",
-                  "设置里可检查和安装新版，启动时也会提示可用更新",
-                  "下载后核对校验值和安装签名，覆盖安装不会清空账本",
-                  "请先手动安装本版；从下一版起就可以在 App 里更新"
-              ]
+                  "三版开屏动画：纸页落笔、一笔成账、金币入账，设置在「开屏动画」里逐版试看并选用",
+                  "更新检查改为两条线路同时请求，5.5 秒内必有结果，不再干等单条线路",
+                  "新版安装包优先走 CDN 镜像，失败自动回退到 GitHub 官方发布",
+                  "覆盖安装，账本、邀请码状态与设置都保留"
+              ],
+    "apkMirrors":  [
+                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@292e4bc957afa4e6a88ab660b1d62d0cfacced89/apk/zhangji-v0.24.0.apk"
+                   ]
 }
