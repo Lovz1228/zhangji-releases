@@ -4,7 +4,7 @@
     "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
     "sha256":  "4a8c51652cd330b3e62c119cd0ccf078a86769080f16975a77913e73a73ff36d",
     "size":  25022427,
-    "publishedAt":  "2026-12-23T17:12:00Z",
+    "publishedAt":  "2026-12-23T17:17:00Z",
     "notes":  [
                   "开屏动画固定为「纸页落笔」，去掉另外两版和设置里的开屏自选/试看入口",
                   "修复部分移动网络下提示「连不上更新服务」：新增更易连通的 CDN/代理更新线路，同时保留 GitHub 官方兜底",
@@ -12,7 +12,6 @@
                   "覆盖安装即可，账本、邀请码状态与原有设置均保留"
               ],
     "apkMirrors":  [
-                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk",
-                       "https://fastly.jsdelivr.net/gh/Lovz1228/zhangji-releases@4378192a7902ab26082fe20c21d5a88b337f41c8/apk/zhangji-v0.24.1.apk"
+                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.24.1/zhangji-v0.24.1.apk"
                    ]
 }
