@@ -1,0 +1,14 @@
+{
+    "versionCode":  43,
+    "versionName":  "0.23.0",
+    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.23.0/zhangji-v0.23.0.apk",
+    "sha256":  "8285fb7a4c4b19742845d51ff233e982a06c21441a75682926c11429e147c0d9",
+    "size":  24973423,
+    "publishedAt":  "2026-12-23T15:40:12Z",
+    "notes":  [
+                  "首次打开要输入好友邀请码，只在本机核对，不上传",
+                  "设置里可检查和安装新版，启动时也会提示可用更新",
+                  "下载后核对校验值和安装签名，覆盖安装不会清空账本",
+                  "请先手动安装本版；从下一版起就可以在 App 里更新"
+              ]
+}
