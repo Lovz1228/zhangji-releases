@@ -1,24 +1,24 @@
-﻿{
-    "size":  25038811,
-    "publishedAt":  "2026-12-25T15:00:12Z",
-    "versionCode":  47,
+{
+    "versionCode":  48,
+    "versionName":  "0.26.0",
+    "size":  25333723,
+    "sha256":  "3b59441ee376658b00da938e8052c2616db4f157ada3dc8fd558b649d6f590eb",
+    "publishedAt":  "2026-12-26T01:50:47Z",
+    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
     "apkMirrors":  [
-                       "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
-                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk"
+                       "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk",
+                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.26.0/zhangji-v0.26.0.apk"
                    ],
-    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.25.0/zhangji-v0.25.0.apk",
     "notes":  [
-                  "一句话记账：修好红包收入判断，“妈妈给的生日红包”现在会归为收入/红包；给出红包仍算支出/人情",
-                  "一句记账的预览卡标签自动换行，长商户名不再把账户挤成竖条",
-                  "统计页柱状图和日期分两行对齐，系统字体放大也不再串位",
-                  "金额识别不再把《沙丘3》的3、A4纸的4、手机型号里的数字当钱；商户名完整保留",
+                  "新增「统计 → 月报 / 年报」：一键切换月报、年报，也能翻看历史月份和年份",
+                  "总览收支、结余、储蓄率、笔数、日均与笔均，带较上期和去年同期对比，上期为零不伪造百分比",
+                  "支出/收入构成与变化、每日/每月趋势、消费习惯、商户/账户分布、预算执行和自动小结",
+                  "支持导出 1080 宽 PNG 长图和 A4 PDF（按板块分页，有页眉页脚页码），全部在本机计算",
                   "覆盖安装即可，账本数据保留"
-              ],
-    "versionName":  "0.25.0",
-    "sha256":  "6e3837c7382d1131791eeb8654fc88c59a736fac98f845794b7b37903dc218e5"
+              ]
 }
