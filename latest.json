@@ -1,22 +1,22 @@
 {
-    "versionCode":  52,
-    "versionName":  "0.27.3",
+    "versionCode":  53,
+    "versionName":  "0.27.4",
     "size":  25366491,
-    "sha256":  "30db0669827054c7ff6c6f1af618cb4bcc93062b60c5d71fa2b8c016f9e6c8f5",
-    "publishedAt":  "2026-12-26T14:58:05Z",
-    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
+    "sha256":  "e05ba81ffd7157ebc51fc8198018ec92b17ba69d1288cea70d0ae35f23b5dddc",
+    "publishedAt":  "2026-12-30T17:58:12Z",
+    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
     "apkMirrors":  [
-                       "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk",
-                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.3/zhangji-v0.27.3.apk"
+                       "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
+                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk"
                    ],
     "notes":  [
-                  "修复月报 / 年报切换后仍出现重叠乱码：过渡动画只作用于屏幕视口，不再给整张超长报告建立图层",
-                  "保留淡入与轻微上滑的切换过渡，切换时回到报告顶部",
-                  "包含八条线路并发整包下载：谁先下完并通过校验就采用谁，断线可续传"
+                  "一句话记账：小写英文词紧跟的数字不再被误当型号，买token10 正确识别 10 元并保留 token 商户名",
+                  "A4、iPhone15、5G 等型号里的数字仍受保护",
+                  "包含 v0.27.3 的月报切换乱码修复与八线路并发更新下载"
               ]
 }
