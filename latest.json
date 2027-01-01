@@ -1,22 +1,22 @@
 {
-    "versionCode":  53,
-    "versionName":  "0.27.4",
-    "size":  25366491,
-    "sha256":  "e05ba81ffd7157ebc51fc8198018ec92b17ba69d1288cea70d0ae35f23b5dddc",
-    "publishedAt":  "2026-12-30T17:58:12Z",
-    "apkUrl":  "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-    "apkMirrors":  [
-                       "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk",
-                       "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.4/zhangji-v0.27.4.apk"
-                   ],
-    "notes":  [
-                  "一句话记账：小写英文词紧跟的数字不再被误当型号，买token10 正确识别 10 元并保留 token 商户名",
-                  "A4、iPhone15、5G 等型号里的数字仍受保护",
-                  "包含 v0.27.3 的月报切换乱码修复与八线路并发更新下载"
-              ]
+    "versionCode": 54,
+    "versionName": "0.27.5",
+    "size": 25366491,
+    "sha256": "6aff64eb5c2f3b50d310357523536377cfe88daa7544bf7bac4449e044881e27",
+    "publishedAt": "2027-01-01T11:08:22Z",
+    "apkUrl": "https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+    "apkMirrors": [
+        "https://axisnow.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://edgeone.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://hk.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://v6.gh-proxy.org/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://gh.monlor.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk",
+        "https://gh-proxy.com/https://github.com/Lovz1228/zhangji-releases/releases/download/v0.27.5/zhangji-v0.27.5.apk"
+    ],
+    "notes": [
+        "一句话记账：拍立得归数码，拍立得9.9工行 识别为 9.9 元、数码、商户拍立得、账户工商银行",
+        "一句话分类待选时点「改一下」可直接进编辑页手动选分类，不强制先选一个，金额、商户、账户保留",
+        "包含 v0.27.4 的模型数字过滤修复与 v0.27.3 的月报 / 年报切换修复"
+    ]
 }
